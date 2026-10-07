@@ -41,7 +41,7 @@ The chapter order follows the engineering worksheet outline. The worksheet secti
 ## Source records
 
 - [Supplied Team 09 workbook](https://docs.google.com/spreadsheets/d/1oU057XgOz6YKb2Pazxcvv9_z2NFfVQNLEpiC7mCxE-M/edit)
-- [Original worksheet template](https://docs.google.com/spreadsheets/d/1ZuL3mjpL7Ot7YLRo4jgC6fLn9M337aMD/edit?usp=drive_link&ouid=1048305982534982026&rtpof=true&sd=true)
+- [Original worksheet template](https://docs.google.com/spreadsheets/d/1ZuL3mjpL7Ot7YLRo4jgC6fLn9M337aMD/edit?usp=drive_link&ouid=104830598253430826538&rtpof=true&sd=true)
 - [Original pertinent information gathering PDF](https://github.com/user-attachments/files/33048319/Pertinent.Information.Gathering.pdf)
 
 **Evaluation status:** The pendulum/escapement alternative has the highest recorded Pugh total (+18). The source does not contain final selection approval, and its concept matrix, Pugh alternatives and justification groups use different design sets. These differences are identified in the relevant chapters.
