@@ -36,6 +36,7 @@ The chapter order follows the engineering worksheet outline. The worksheet secti
   - [5.3 PRODUCT ARCHITECTURE](https://github.com/R-div-Engg-Exploration-2026-27-Odd/Repo-9/wiki/5.-CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE#53-product-architecture)
   - [5.4 FUNCTION CLUSTERING](https://github.com/R-div-Engg-Exploration-2026-27-Odd/Repo-9/wiki/5.-CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE#54-function-clustering)
   - [5.5 INTERACTION BETWEEN SUBSYSTEMS](https://github.com/R-div-Engg-Exploration-2026-27-Odd/Repo-9/wiki/5.-CONCEPT-EVALUATION-AND-PRODUCT-ARCHITECTURE#55-interaction-between-subsystems)
+- [6. Virtual Implementation](https://github.com/R-div-Engg-Exploration-2026-27-Odd/Repo-9/wiki/6.-Virtual-Implementation)
 - [Appendix — Bill of Materials and Source Notes](https://github.com/R-div-Engg-Exploration-2026-27-Odd/Repo-9/wiki/Appendix-%E2%80%90-Bill-of-Materials-and-Source-Notes)
 
 ## Source records
